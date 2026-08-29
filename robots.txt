@@ -1,0 +1,13 @@
+---
+layout: null
+permalink: /robots.txt
+---
+User-agent: Googlebot-Image
+Disallow: /images/
+
+User-agent: Bingbot
+Disallow: /images/
+
+User-agent: *
+Disallow: /images/
+Allow: /
